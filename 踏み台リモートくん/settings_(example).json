@@ -1,0 +1,10 @@
+{
+    "LOCAL_HOST":"127.0.0.1",
+    "LOCAL_PORT":53389,
+    "REMOTE_IP":"192.168.1.101",
+    "REMOTE_PORT":3389,
+    "FIRST_HOP_HOST":"10.130.50.60",
+    "FIRST_HOP_PORT":22,
+    "SSH_USERNAME1":"username",
+    "SSH_PASSWORD1":"password"
+}
